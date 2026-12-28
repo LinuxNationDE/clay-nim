@@ -17,7 +17,7 @@
 
 import std/os
 
-const clayDir = currentSourcePath().parentDir.parentDir / "vendor"
+const clayDir = currentSourcePath().parentDir / "vendor"
 {.passc: "-I\"" & clayDir & "\"".}
 {.compile: clayDir / "clay_shim.c".}
 

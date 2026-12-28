@@ -1,5 +1,5 @@
 ## Minimal clay-nim example: lay out a card, print the commands and bounds.
-import clay
+import ../clay
 
 clayMeasureProc = proc(text: string, fontSize: float32): float32 =
   float32(text.len) * fontSize * 0.6'f32

@@ -1,5 +1,5 @@
 ## Exercises every Clay v0.14 feature exposed by clay-nim.
-import clay
+import ../clay
 
 clayMeasureProc = proc(text: string, fontSize: float32): float32 =
   float32(text.len) * fontSize * 0.6'f32
