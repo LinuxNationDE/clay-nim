@@ -4,6 +4,7 @@ description   = "Scalar-only Nim wrapper for Clay layout, with a C ABI shim"
 license       = "MIT"
 srcDir        = "."
 installDirs   = @["vendor"]
+installFiles  = @["clay.nim"]
 
 requires "nim >= 2.0.0"
 
