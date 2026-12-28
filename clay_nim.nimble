@@ -3,6 +3,7 @@ author        = "LinuxNation"
 description   = "Scalar-only Nim wrapper for Clay layout, with a C ABI shim"
 license       = "MIT"
 srcDir        = "src"
+installDirs   = @["vendor"]
 
 requires "nim >= 2.0.0"
 
